@@ -23,5 +23,3 @@ linker = "isolated"
 #registry = { url = "https://registry.npmjs.org", token = "123456" }
 # set a username/password
 #registry = "https://username:password@registry.npmjs.org"
-
-

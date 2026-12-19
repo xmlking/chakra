@@ -5,8 +5,8 @@
   "description": "Shared utilities for workspace packages",
   "type": "module",
   "exports": {
-    ".": "./src/index.ts",
-    "./*": "./src/*.ts"
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
   },
   "scripts": {
     "clean": "git clean -xdf dist test-results coverage node_modules",

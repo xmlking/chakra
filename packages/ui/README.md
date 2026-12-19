@@ -122,7 +122,7 @@ bunx --bun shadcn@latest add @reui/c-data-grid-1
 ### Initial setup
 
 ```shell
-bunx --bun shadcn@latest init --src-dir sidebar-07
+bunx --bun shadcn@latest init  --monorepo --base ui-sdk --preset nova --template start --name chakra
 ```
 
 ### Presets

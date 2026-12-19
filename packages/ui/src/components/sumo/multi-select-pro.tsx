@@ -267,6 +267,7 @@ export const MultipleSelector = React.forwardRef<MultipleSelectorRef, MultipleSe
 
     useEffect(() => {
       if (value) {
+        // oxlint-disable-next-line react/set-state-in-effect
         setSelected(value);
       }
     }, [value]);
@@ -278,6 +279,7 @@ export const MultipleSelector = React.forwardRef<MultipleSelectorRef, MultipleSe
       }
       const newOption = transToGroupOption(arrayOptions || [], groupBy);
       if (JSON.stringify(newOption) !== JSON.stringify(options)) {
+        // oxlint-disable-next-line react/set-state-in-effect
         setOptions(newOption);
       }
     }, [arrayDefaultOptions, arrayOptions, groupBy, onSearch, options]);

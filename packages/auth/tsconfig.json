@@ -1,7 +1,6 @@
 {
   "compilerOptions": {
     "allowImportingTsExtensions": true,
-    "declaration": true,
     "esModuleInterop": true,
     "isolatedModules": true,
     "jsx": "react-jsx",

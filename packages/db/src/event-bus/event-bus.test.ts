@@ -224,7 +224,9 @@ describe.skipIf(!DATABASE_URL)("EventBus (postgres)", () => {
   it("drops duplicate envelope ids inside the dedupe window", async () => {
     const bus = makeBus();
     let calls = 0;
-    bus.on("orders:created", () => void calls++);
+    bus.on("orders:created", () => {
+      calls++;
+    });
     await bus.start();
 
     const envelope = JSON.stringify({
